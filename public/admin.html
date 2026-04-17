@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Upload Photos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <p class="eyebrow">Admin Upload</p>
+        <h1>Place a new memory in the gallery.</h1>
+        <p class="hero-copy">
+          This page is private. After you enter your password, you can upload an
+          image, add a name and caption, and the main gallery page will update
+          automatically.
+        </p>
+        <div class="status-bar">
+          <a class="pill link-pill" href="/">Back to gallery</a>
+        </div>
+      </header>
+
+      <main>
+        <section class="intro-card">
+          <h2>Upload a photo</h2>
+          <p class="admin-note">
+            Keep this page and your password to yourself. Your friends only need
+            the main gallery link.
+          </p>
+          <form id="upload-form" class="upload-form">
+            <label class="field">
+              <span>Friend name</span>
+              <input type="text" name="name" required />
+            </label>
+
+            <label class="field">
+              <span>Caption</span>
+              <textarea name="caption" rows="4" placeholder="What was happening in this photo?"></textarea>
+            </label>
+
+            <label class="field">
+              <span>Image file</span>
+              <input type="file" name="photo" accept="image/*" required />
+            </label>
+
+            <button class="submit-button" type="submit">Upload photo</button>
+            <p id="form-message" class="form-message" aria-live="polite"></p>
+          </form>
+        </section>
+      </main>
+    </div>
+
+    <script src="/admin.js" defer></script>
+  </body>
+</html>

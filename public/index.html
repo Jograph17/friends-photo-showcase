@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Friends Gallery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <p class="eyebrow">Photo Showcase</p>
+        <h1>Moments with the people who matter most.</h1>
+        <p class="hero-copy">
+          A simple gallery site for your friends' photos, hosted on Render with
+          WebSocket support for live status updates.
+        </p>
+        <div class="status-bar">
+          <span id="socket-status" class="pill">Connecting...</span>
+          <span id="viewer-count" class="pill muted">Viewers online: 0</span>
+        </div>
+      </header>
+
+      <main>
+        <section class="intro-card">
+          <h2>Your gallery</h2>
+          <p>
+            A simple private gallery where your friends can view photos and read
+            the caption under each one.
+          </p>
+        </section>
+
+        <section id="gallery" class="gallery" aria-live="polite"></section>
+      </main>
+    </div>
+
+    <template id="photo-card-template">
+      <article class="photo-card">
+        <img class="photo-image" alt="" loading="lazy" />
+        <div class="photo-content">
+          <div class="photo-meta">
+            <p class="photo-name"></p>
+            <p class="photo-caption"></p>
+          </div>
+        </div>
+      </article>
+    </template>
+
+    <script src="/app.js" defer></script>
+  </body>
+</html>
